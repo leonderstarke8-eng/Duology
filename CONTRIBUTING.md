@@ -22,3 +22,7 @@ Thanks for helping. Duology is useful only if every rule in it is true, so contr
 Short sentences, plain words, active voice. Keep each `SKILL.md` under about 300 lines and move details into its `references/` folder.
 
 Duology is not affiliated with Apple Inc. Don't use Apple logos or images in contributions.
+
+## Maintainer
+
+This repository is maintained by [@leonderstarke8-eng](https://github.com/leonderstarke8-eng).

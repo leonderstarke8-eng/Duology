@@ -1,3 +1,29 @@
+# Duology
+
+Claude Code skills for designing, building, testing and shipping apps on iPhone Duo and iOS 27. Layout patterns, app recipes, a fold linter and pose checks
+
+[![GitHub stars](https://img.shields.io/github/stars/Kimeur/duology?style=flat-square&color=f4c430)](https://github.com/Kimeur/duology/stargazers) [![Release](https://img.shields.io/github/v/release/Kimeur/duology?style=flat-square&color=1d7a4b)](https://github.com/Kimeur/duology/releases) [![Skills](https://img.shields.io/badge/skills-36_built_·_36_planned-2b55c7?style=flat-square)](#whats-inside) [![Commands and agents](https://img.shields.io/badge/commands_·_agents-6_·_2_built-2b55c7?style=flat-square)](#commands-and-agents) [![Recipes](https://img.shields.io/badge/app_recipes-8_built_·_8_planned-2b55c7?style=flat-square)](#app-recipes) [![Built for Xcode 27.1](https://img.shields.io/badge/built_for-Xcode_27.1_·_iOS_27.1-1d7a4b?style=flat-square)](#verified-on) [![Claude Code plugin](https://img.shields.io/badge/Claude_Code-plugin-d97757?style=flat-square)](#quick-start) [![Last commit](https://img.shields.io/github/last-commit/Kimeur/duology?style=flat-square)](https://github.com/Kimeur/duology/commits) [![MIT license](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
+
+## Table of contents
+
+- [Claude Code skills for designing, building, testing and shipping apps on iPhone Duo.](#claude-code-skills-for-designing-building-testing-and-shipping-apps-on-iphone-duo)
+- [The problem](#the-problem)
+- [How Duology fixes it](#how-duology-fixes-it)
+- [Quick start](#quick-start)
+- [Ask Claude](#ask-claude)
+- [What's inside](#whats-inside)
+- [Commands and agents](#commands-and-agents)
+- [Layout patterns](#layout-patterns)
+- [App recipes](#app-recipes)
+- [Proof, not promises](#proof-not-promises)
+- [Verified on](#verified-on)
+- [FAQ](#faq)
+- [Documentation](#documentation)
+- [Star history](#star-history)
+- [Acknowledgements](#acknowledgements)
+
+---
+
 <div align="center">
 
 <picture>
@@ -6,24 +32,13 @@
   <img src="docs/assets/banner-light.svg" alt="Duology: design, build, test and ship apps for iPhone Duo with Claude Code" width="100%" />
 </picture>
 
-# Duology
-
 ### Claude Code skills for designing, building, testing and shipping apps on iPhone Duo.
 
 **Your agent learned iOS before the iPhone Duo existed. Duology teaches it the rest.**
 
-[![GitHub stars](https://img.shields.io/github/stars/Kimeur/duology?style=flat-square&color=f4c430)](https://github.com/Kimeur/duology/stargazers)
-[![Release](https://img.shields.io/github/v/release/Kimeur/duology?style=flat-square&color=1d7a4b)](https://github.com/Kimeur/duology/releases)
-[![Skills](https://img.shields.io/badge/skills-36_built_·_36_planned-2b55c7?style=flat-square)](#whats-inside)
-[![Commands and agents](https://img.shields.io/badge/commands_·_agents-6_·_2_built-2b55c7?style=flat-square)](#commands-and-agents)
-[![Recipes](https://img.shields.io/badge/app_recipes-8_built_·_8_planned-2b55c7?style=flat-square)](#app-recipes)
-[![Built for Xcode 27.1](https://img.shields.io/badge/built_for-Xcode_27.1_·_iOS_27.1-1d7a4b?style=flat-square)](#verified-on)
-[![Claude Code plugin](https://img.shields.io/badge/Claude_Code-plugin-d97757?style=flat-square)](#quick-start)
 <!-- skills.sh badge: add once the repo is listed
 [![skills.sh](https://skills.sh/b/Kimeur/duology?style=flat-square)](https://skills.sh/Kimeur/duology)
 -->
-[![Last commit](https://img.shields.io/github/last-commit/Kimeur/duology?style=flat-square)](https://github.com/Kimeur/duology/commits)
-[![MIT license](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
 
 <!-- Trendshift badge: add once the repo is listed (trendshift.io assigns the id)
 <a href="https://trendshift.io/repositories/ID" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/ID" alt="Kimeur%2Fduology | Trendshift" width="250" height="55"/></a>
@@ -436,4 +451,4 @@ Built on Apple's iPhone Duo Tech Talks and Human Interface Guidelines, and on de
 
 ## License
 
-[MIT](LICENSE). Apple documentation is linked, never copied. Apple, iPhone and Xcode are trademarks of Apple Inc.
+`MIT` — see [LICENSE](LICENSE), which is the original licence and has not been modified.
